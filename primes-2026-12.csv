@@ -1,0 +1,52 @@
+﻿marque;categorie;prime_filleul;montant_eur;type
+Hello bank!;Banques en ligne;Jusqu’à 280 €;280;plafond (« jusqu’à »)
+BoursoBank;Banques en ligne;Jusqu’à 180 €;180;plafond (« jusqu’à »)
+BNP Paribas;Banques en ligne;Jusqu’à 160 €;160;plafond (« jusqu’à »)
+Fortuneo;Banques en ligne;Jusqu’à 150 €;150;plafond (« jusqu’à »)
+Crédit Agricole;Banques en ligne;Jusqu’à 100 €;100;plafond (« jusqu’à »)
+Lendermarket;Investissement, épargne et crédit;75 € dès 500 € investis;75;montant annoncé
+Direct Assurance;Assurance et mutuelle;50 € remboursés;50;montant annoncé
+Meilleurtaux;Investissement, épargne et crédit;50 € (assurance de prêt);50;montant annoncé
+TheFork;Alimentation et livraison;50 € sur un repas (2 000 Yums);50;montant annoncé
+Airbnb;Voyage et mobilité;23 € sur une 1re expérience;23;montant annoncé
+Gaz de Bordeaux;Électricité, gaz et énergie;20 € sur la 1re facture;20;montant annoncé
+GreenGo;Voyage et mobilité;20 € sur le 1er séjour;20;montant annoncé
+TotalEnergies;Électricité, gaz et énergie;20 € sur la 1re facture;20;montant annoncé
+Alpiq;Électricité, gaz et énergie;15 € sur la 1re facture;15;montant annoncé
+Jow;Alimentation et livraison;15 € sur vos 2 premières commandes;15;montant annoncé
+PretUp;Investissement, épargne et crédit;15 € offerts;15;montant annoncé
+RED by SFR;Mobile et internet;Jusqu’à 15 €;15;plafond (« jusqu’à »)
+Bebeboutik;Shopping, mode et maison;10 € de réduction dès 40 € d’achat;10;montant annoncé
+Bienprêter;Investissement, épargne et crédit;10 € offerts;10;montant annoncé
+Etam;Shopping, mode et maison;10 € de réduction dès 50 € d’achat;10;montant annoncé
+Freecash;Cashback et bons plans;10 € de bonus de bienvenue;10;montant annoncé
+Hello Watt;Électricité, gaz et énergie;10 € offerts;10;montant annoncé
+PayPal;Néobanques, paiement et comptes pro;10 € en bon d’achat;10;montant annoncé
+Showroomprivé;Shopping, mode et maison;Bon d’achat de 10 € dès 80 € d’achat;10;montant annoncé
+Veepee;Shopping, mode et maison;10 € offerts;10;montant annoncé
+Whatnot;Shopping, mode et maison;Crédit de 10 à 200 € (montant aléatoire);10;montant variable
+LadyCashback;Cashback et bons plans;7,50 € de bonus de bienvenue;7,50;montant annoncé
+Bankin';Néobanques, paiement et comptes pro;5 € de bonus;5;montant annoncé
+Beebs;Shopping, mode et maison;5 € en bon d’achat;5;montant annoncé
+Capital Koala;Cashback et bons plans;5 € sur la cagnotte;5;montant annoncé
+Joko;Cashback et bons plans;5 € offerts;5;montant annoncé
+Letyshops;Cashback et bons plans;5 € dès 30 € d’achat;5;montant annoncé
+Poulpeo;Cashback et bons plans;5 € offerts;5;montant annoncé
+Trade Republic;Investissement, épargne et crédit;Une action de 5 à 200 €;5;montant variable
+Woolsocks;Cashback et bons plans;5 € de bonus filleul;5;montant annoncé
+iGraal;Cashback et bons plans;3 € de bienvenue;3;montant annoncé
+Naomi;Cashback et bons plans;3 € de bienvenue;3;montant annoncé
+Wanteeed;Cashback et bons plans;3 € à l’inscription;3;montant annoncé
+Yoojo;Logiciels et services en ligne;3 € sur le 1er service;3;montant annoncé
+Shopmium;Cashback et bons plans;2 € sur la cagnotte;2;montant annoncé
+10%;Cashback et bons plans;10 % de cashback dès le 1er ticket;;pourcentage
+Beauté Privée;Shopping, mode et maison;-10 % sur la 1re commande;;pourcentage
+Bolt;Voyage et mobilité;-50 % sur 3 trajets;;pourcentage
+Bricks;Investissement, épargne et crédit;1 % de vos premiers versements;;pourcentage
+La Première Brique;Investissement, épargne et crédit;1 % du 1er investissement;;pourcentage
+Lemonade;Assurance et mutuelle;Pas de prime filleul garantie;;sans montant annoncé
+N26;Néobanques, paiement et comptes pro;Selon l’offre du moment;;sans montant annoncé
+Sumeria;Néobanques, paiement et comptes pro;Pas de prime filleul;;sans montant annoncé
+Tokimo;Investissement, épargne et crédit;1 % du 1er investissement;;pourcentage
+Uber;Voyage et mobilité;Réduction sur la 1re course;;sans montant annoncé
+Voyage Privé;Voyage et mobilité;Pas de prime filleul;;sans montant annoncé

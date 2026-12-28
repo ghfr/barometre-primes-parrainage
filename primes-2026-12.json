@@ -1,0 +1,373 @@
+{
+  "titre": "Primes de parrainage en France, relevé de décembre 2026",
+  "releve_le": "2026-12-28",
+  "source": "https://lecodeparrain.fr/guides/barometre-primes-parrainage/",
+  "conditions": "Réutilisation libre avec lien vers la source",
+  "indicateurs": {
+    "offres": 51,
+    "chiffrees": 40,
+    "moyenne": 35,
+    "mediane": 10.0,
+    "max": 280,
+    "total": 1389.5
+  },
+  "offres": [
+    {
+      "marque": "Hello bank!",
+      "categorie": "Banques en ligne",
+      "prime_filleul": "Jusqu’à 280 €",
+      "montant_eur": 280,
+      "type": "plafond (« jusqu’à »)"
+    },
+    {
+      "marque": "BoursoBank",
+      "categorie": "Banques en ligne",
+      "prime_filleul": "Jusqu’à 180 €",
+      "montant_eur": 180,
+      "type": "plafond (« jusqu’à »)"
+    },
+    {
+      "marque": "BNP Paribas",
+      "categorie": "Banques en ligne",
+      "prime_filleul": "Jusqu’à 160 €",
+      "montant_eur": 160,
+      "type": "plafond (« jusqu’à »)"
+    },
+    {
+      "marque": "Fortuneo",
+      "categorie": "Banques en ligne",
+      "prime_filleul": "Jusqu’à 150 €",
+      "montant_eur": 150,
+      "type": "plafond (« jusqu’à »)"
+    },
+    {
+      "marque": "Crédit Agricole",
+      "categorie": "Banques en ligne",
+      "prime_filleul": "Jusqu’à 100 €",
+      "montant_eur": 100,
+      "type": "plafond (« jusqu’à »)"
+    },
+    {
+      "marque": "Lendermarket",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "75 € dès 500 € investis",
+      "montant_eur": 75,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Direct Assurance",
+      "categorie": "Assurance et mutuelle",
+      "prime_filleul": "50 € remboursés",
+      "montant_eur": 50,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Meilleurtaux",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "50 € (assurance de prêt)",
+      "montant_eur": 50,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "TheFork",
+      "categorie": "Alimentation et livraison",
+      "prime_filleul": "50 € sur un repas (2 000 Yums)",
+      "montant_eur": 50,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Airbnb",
+      "categorie": "Voyage et mobilité",
+      "prime_filleul": "23 € sur une 1re expérience",
+      "montant_eur": 23,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Gaz de Bordeaux",
+      "categorie": "Électricité, gaz et énergie",
+      "prime_filleul": "20 € sur la 1re facture",
+      "montant_eur": 20,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "GreenGo",
+      "categorie": "Voyage et mobilité",
+      "prime_filleul": "20 € sur le 1er séjour",
+      "montant_eur": 20,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "TotalEnergies",
+      "categorie": "Électricité, gaz et énergie",
+      "prime_filleul": "20 € sur la 1re facture",
+      "montant_eur": 20,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Alpiq",
+      "categorie": "Électricité, gaz et énergie",
+      "prime_filleul": "15 € sur la 1re facture",
+      "montant_eur": 15,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Jow",
+      "categorie": "Alimentation et livraison",
+      "prime_filleul": "15 € sur vos 2 premières commandes",
+      "montant_eur": 15,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "PretUp",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "15 € offerts",
+      "montant_eur": 15,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "RED by SFR",
+      "categorie": "Mobile et internet",
+      "prime_filleul": "Jusqu’à 15 €",
+      "montant_eur": 15,
+      "type": "plafond (« jusqu’à »)"
+    },
+    {
+      "marque": "Bebeboutik",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "10 € de réduction dès 40 € d’achat",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Bienprêter",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "10 € offerts",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Etam",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "10 € de réduction dès 50 € d’achat",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Freecash",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "10 € de bonus de bienvenue",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Hello Watt",
+      "categorie": "Électricité, gaz et énergie",
+      "prime_filleul": "10 € offerts",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "PayPal",
+      "categorie": "Néobanques, paiement et comptes pro",
+      "prime_filleul": "10 € en bon d’achat",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Showroomprivé",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "Bon d’achat de 10 € dès 80 € d’achat",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Veepee",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "10 € offerts",
+      "montant_eur": 10,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Whatnot",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "Crédit de 10 à 200 € (montant aléatoire)",
+      "montant_eur": 10,
+      "type": "montant variable"
+    },
+    {
+      "marque": "LadyCashback",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "7,50 € de bonus de bienvenue",
+      "montant_eur": 7.5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Bankin'",
+      "categorie": "Néobanques, paiement et comptes pro",
+      "prime_filleul": "5 € de bonus",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Beebs",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "5 € en bon d’achat",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Capital Koala",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "5 € sur la cagnotte",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Joko",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "5 € offerts",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Letyshops",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "5 € dès 30 € d’achat",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Poulpeo",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "5 € offerts",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Trade Republic",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "Une action de 5 à 200 €",
+      "montant_eur": 5,
+      "type": "montant variable"
+    },
+    {
+      "marque": "Woolsocks",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "5 € de bonus filleul",
+      "montant_eur": 5,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "iGraal",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "3 € de bienvenue",
+      "montant_eur": 3,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Naomi",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "3 € de bienvenue",
+      "montant_eur": 3,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Wanteeed",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "3 € à l’inscription",
+      "montant_eur": 3,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Yoojo",
+      "categorie": "Logiciels et services en ligne",
+      "prime_filleul": "3 € sur le 1er service",
+      "montant_eur": 3,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "Shopmium",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "2 € sur la cagnotte",
+      "montant_eur": 2,
+      "type": "montant annoncé"
+    },
+    {
+      "marque": "10%",
+      "categorie": "Cashback et bons plans",
+      "prime_filleul": "10 % de cashback dès le 1er ticket",
+      "montant_eur": null,
+      "type": "pourcentage"
+    },
+    {
+      "marque": "Beauté Privée",
+      "categorie": "Shopping, mode et maison",
+      "prime_filleul": "-10 % sur la 1re commande",
+      "montant_eur": null,
+      "type": "pourcentage"
+    },
+    {
+      "marque": "Bolt",
+      "categorie": "Voyage et mobilité",
+      "prime_filleul": "-50 % sur 3 trajets",
+      "montant_eur": null,
+      "type": "pourcentage"
+    },
+    {
+      "marque": "Bricks",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "1 % de vos premiers versements",
+      "montant_eur": null,
+      "type": "pourcentage"
+    },
+    {
+      "marque": "La Première Brique",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "1 % du 1er investissement",
+      "montant_eur": null,
+      "type": "pourcentage"
+    },
+    {
+      "marque": "Lemonade",
+      "categorie": "Assurance et mutuelle",
+      "prime_filleul": "Pas de prime filleul garantie",
+      "montant_eur": null,
+      "type": "sans montant annoncé"
+    },
+    {
+      "marque": "N26",
+      "categorie": "Néobanques, paiement et comptes pro",
+      "prime_filleul": "Selon l’offre du moment",
+      "montant_eur": null,
+      "type": "sans montant annoncé"
+    },
+    {
+      "marque": "Sumeria",
+      "categorie": "Néobanques, paiement et comptes pro",
+      "prime_filleul": "Pas de prime filleul",
+      "montant_eur": null,
+      "type": "sans montant annoncé"
+    },
+    {
+      "marque": "Tokimo",
+      "categorie": "Investissement, épargne et crédit",
+      "prime_filleul": "1 % du 1er investissement",
+      "montant_eur": null,
+      "type": "pourcentage"
+    },
+    {
+      "marque": "Uber",
+      "categorie": "Voyage et mobilité",
+      "prime_filleul": "Réduction sur la 1re course",
+      "montant_eur": null,
+      "type": "sans montant annoncé"
+    },
+    {
+      "marque": "Voyage Privé",
+      "categorie": "Voyage et mobilité",
+      "prime_filleul": "Pas de prime filleul",
+      "montant_eur": null,
+      "type": "sans montant annoncé"
+    }
+  ]
+}
